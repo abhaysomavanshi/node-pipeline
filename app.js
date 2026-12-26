@@ -14,7 +14,7 @@ const server = http.createServer((req, res) => {
             <h2>Jenkins Build Successful</h2>
             <p>This website is deployed using Jenkins Pipeline.</p>
             <p>GitHub → Jenkins → Build → Test → Deploy</p>
-            <h2>Version: 2.0</h2>
+            <h2>Version: 3.0</h2>
         </body>
         </html>
     `);
